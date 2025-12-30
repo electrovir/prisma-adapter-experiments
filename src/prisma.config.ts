@@ -1,10 +1,10 @@
 import {assertWrap} from '@augment-vir/assert';
-import {PrismaAdapterType} from './prisma-adapter-type.js';
+import {PrismaAdapterType} from './util/prisma-adapter-type.js';
 import {
     createPrismaConfig,
     prismaAdapterTypeEnvVarName,
     testNameEnvVarName,
-} from './prisma-config-setup.js';
+} from './util/prisma-config-setup.js';
 
 const adapterType = assertWrap.isEnumValue(
     process.env[prismaAdapterTypeEnvVarName],
